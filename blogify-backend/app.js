@@ -15,3 +15,4 @@ app.use('/api/auth', authRoutes);
 app.use('/api/posts', postRoutes);
 
 module.exports = app;
+// minor change for PR
